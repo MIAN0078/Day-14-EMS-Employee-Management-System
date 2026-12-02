@@ -1,0 +1,22 @@
+{
+  "departments": [
+    { "id": 1, "name": "Engineering", "head": "Ayesha Khan" },
+    { "id": 2, "name": "Design", "head": "Bilal Ahmed" },
+    { "id": 3, "name": "Sales", "head": "Sara Malik" },
+    { "id": 4, "name": "HR", "head": "Usman Tariq" }
+  ],
+  "employees": [
+    { "id": 1, "name": "Ayesha Khan", "email": "ayesha@company.com", "department": "Engineering", "role": "Engineering Lead", "salary": 220000, "status": "active", "joinDate": "2021-03-15" },
+    { "id": 2, "name": "Bilal Ahmed", "email": "bilal@company.com", "department": "Design", "role": "Design Director", "salary": 190000, "status": "active", "joinDate": "2022-01-10" },
+    { "id": 3, "name": "Sara Malik", "email": "sara@company.com", "department": "Sales", "role": "Sales Manager", "salary": 170000, "status": "active", "joinDate": "2022-06-01" },
+    { "id": 4, "name": "Usman Tariq", "email": "usman@company.com", "department": "HR", "role": "HR Manager", "salary": 160000, "status": "inactive", "joinDate": "2020-09-20" },
+    { "id": 5, "name": "Hira Noor", "email": "hira@company.com", "department": "Engineering", "role": "Frontend Developer", "salary": 150000, "status": "active", "joinDate": "2026-11-10" },
+    { "id": 6, "name": "Zain Ali", "email": "zain@company.com", "department": "Engineering", "role": "Backend Developer", "salary": 155000, "status": "active", "joinDate": "2026-10-25" },
+    { "id": 7, "name": "Maryam Shah", "email": "maryam@company.com", "department": "Design", "role": "UI Designer", "salary": 120000, "status": "active", "joinDate": "2026-09-30" },
+    { "id": 8, "name": "Hassan Raza", "email": "hassan@company.com", "department": "Sales", "role": "Account Executive", "salary": 110000, "status": "inactive", "joinDate": "2023-02-14" },
+    { "id": 9, "name": "Fatima Zahra", "email": "fatima@company.com", "department": "HR", "role": "Recruiter", "salary": 105000, "status": "active", "joinDate": "2024-04-05" },
+    { "id": 10, "name": "Omar Farooq", "email": "omar@company.com", "department": "Engineering", "role": "QA Engineer", "salary": 125000, "status": "active", "joinDate": "2023-08-21" },
+    { "id": 11, "name": "Noor Fatima", "email": "noor@company.com", "department": "Sales", "role": "Sales Associate", "salary": 90000, "status": "active", "joinDate": "2025-05-12" },
+    { "id": 12, "name": "Ali Hamza", "email": "ali@company.com", "department": "Design", "role": "UX Researcher", "salary": 115000, "status": "active", "joinDate": "2026-11-18" }
+  ]
+}
